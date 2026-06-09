@@ -1,0 +1,74 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+# ==========================================
+# PACOTES E COMPILADOS DO JAVA (O Mais Importante)
+# ==========================================
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.log
+
+# ==========================================
+# AMBIENTE DE DESENVOLVIMENTO (Onde estão os seus segredos)
+# ==========================================
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json.example
+
+# Outras IDEs (IntelliJ, Eclipse)
+.idea/
+*.iml
+*.iws
+.project
+.classpath
+.settings/
+.springBeans
+
+# ==========================================
+# VARIÁVEIS DE AMBIENTE LOCAIS (Prevenção futura)
+# ==========================================
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# SISTEMAS OPERATIVOS
+# ==========================================
+.DS_Store
+Thumbs.db
